@@ -1,0 +1,126 @@
+/* にぱぐ三日 style.css — 基調色は鮮やかな緑（Ikeda 指示 2026-12-01） */
+:root{
+  --green:#00a83c;
+  --green-vivid:#00c853;
+  --green-dark:#00702a;
+  --green-deep:#04511f;
+  --green-soft:#e6f7ec;
+  --green-pale:#f2fbf5;
+  --ink:#22301f;
+  --muted:#5c6b5a;
+  --line:#cfe8d6;
+  --paper:#ffffff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--green-pale);line-height:1.8;font-size:16px}
+a{color:var(--green-dark)}
+a:hover{color:var(--green)}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+main{display:block;padding-bottom:48px}
+h1{font-size:1.65rem;line-height:1.45;margin:.4em 0 .3em;color:var(--green-deep)}
+h2{font-size:1.3rem;margin:1.6em 0 .6em;padding:.35em .6em;background:var(--green-soft);border-left:6px solid var(--green);border-radius:0 8px 8px 0;color:var(--green-deep)}
+h3{font-size:1.12rem;margin:1.2em 0 .4em;color:var(--green-deep)}
+p{margin:.6em 0}
+ul,ol{margin:.5em 0 .8em;padding-left:1.4em}
+li{margin:.3em 0}
+.note,.src{color:var(--muted);font-size:.88rem}
+.lead{font-size:1.05rem}
+.updated{color:var(--green-dark);font-weight:700;font-size:.92rem;margin:.2em 0 .8em}
+.badge-note{background:#fff;border:1px dashed var(--green);border-radius:8px;padding:.5em .8em;font-size:.92rem}
+.more-link{font-weight:700}
+
+/* ヘッダー */
+.site-header{background:linear-gradient(120deg,var(--green-dark),var(--green) 55%,var(--green-vivid));color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 2px 8px rgba(0,80,30,.25)}
+.header-inner{max-width:960px;margin:0 auto;padding:10px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
+.brand{color:#fff;text-decoration:none;display:flex;align-items:baseline;gap:10px}
+.brand:hover{color:#fff}
+.brand small{font-size:.72rem;opacity:.85;letter-spacing:.04em}
+.logo-text{font-size:1.7rem;font-weight:900;letter-spacing:.06em;line-height:1;color:#fff}
+.logo-text .dk{position:relative;display:inline-block}
+.logo-text .paw{position:absolute;width:.52em;height:.52em;right:-.34em;top:-.3em;fill:#fff;transform:rotate(18deg)}
+.site-nav{margin-left:auto;display:flex;flex-wrap:wrap;gap:4px 14px}
+.site-nav a{color:#fff;text-decoration:none;font-size:.92rem;font-weight:700;padding:4px 2px;border-bottom:2px solid transparent}
+.site-nav a:hover{border-bottom-color:#fff;color:#fff}
+
+/* パンくず */
+.crumbs{font-size:.85rem;color:var(--muted);margin:14px 0 4px}
+.crumbs a{color:var(--green-dark)}
+
+/* ヒーロー */
+.hero{background:#fff;border:2px solid var(--green);border-radius:14px;padding:22px 20px;margin:20px 0 8px;text-align:center}
+.hero-badge{display:inline-block;background:var(--green);color:#fff;font-weight:900;border-radius:999px;padding:.15em 1em;font-size:.9rem;letter-spacing:.2em;margin:0}
+.hero h1{margin:.35em 0 .2em;font-size:1.9rem}
+.hero-sub{color:var(--muted);margin:.2em 0 0}
+
+/* 地図 */
+.map-wrap{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px}
+.japan-map{width:100%;height:auto;display:block}
+.japan-map .prefecture polygon{fill:#e2e2e2;stroke:#b9b9b9;stroke-width:1}
+.japan-map .prefecture.has-plan polygon{fill:var(--green-vivid);stroke:var(--green-dark)}
+.japan-map a .prefecture.has-plan polygon{cursor:pointer}
+.japan-map a:hover .prefecture.has-plan polygon{fill:var(--green-dark)}
+.map-legend{font-size:.9rem;color:var(--muted)}
+.map-legend .lg-has,.map-legend .lg-none{display:inline-block;width:1em;height:1em;border-radius:3px;vertical-align:-.1em;margin:0 .3em 0 .8em}
+.map-legend .lg-has{background:var(--green-vivid);border:1px solid var(--green-dark)}
+.map-legend .lg-none{background:#e2e2e2;border:1px solid #b9b9b9}
+.area-chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.area-chip{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:.35em 1.1em}
+a.area-chip:hover{background:var(--green-dark);color:#fff}
+.area-chip.off{background:#e8e8e8;color:#999}
+
+/* 都道府県リスト */
+.pref-groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.pref-group{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.pref-group h3{margin:.2em 0 .4em;font-size:1rem}
+.pref-list{list-style:none;margin:0;padding:0}
+.pref-list li{margin:0;border-bottom:1px solid #eef5ef}
+.pref-list li:last-child{border-bottom:none}
+.pref-list a{display:block;padding:.45em .2em;text-decoration:none;font-weight:700}
+.pref-list li.off{padding:.45em .2em;color:#aaa}
+
+/* プランカード */
+.plan-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.plan-card{display:block;background:#fff;border:1px solid var(--line);border-top:5px solid var(--green);border-radius:10px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.plan-card:hover{border-color:var(--green);box-shadow:0 3px 10px rgba(0,120,50,.15);color:var(--ink)}
+.plan-card h3{margin:.1em 0 .3em;font-size:1.05rem;line-height:1.5}
+.pc-meta{color:var(--green-dark);font-weight:700;font-size:.88rem;margin:.2em 0}
+.pc-budget{font-size:.9rem;color:var(--muted);margin:.2em 0}
+.pc-updated{font-size:.82rem;color:var(--muted);margin:.2em 0 0}
+.theme-link{font-weight:700;font-size:1.05rem}
+
+/* 表 */
+table{border-collapse:collapse;width:100%;margin:.6em 0 1em;background:#fff}
+.data-table th,.data-table td,.itinerary th,.itinerary td{border:1px solid var(--line);padding:.5em .7em;vertical-align:top;text-align:left}
+.data-table th{background:var(--green-soft);width:32%;font-weight:700}
+.itinerary th.time{background:var(--green-soft);width:5.2em;white-space:nowrap;color:var(--green-deep)}
+.day h3{border-bottom:2px solid var(--green);padding-bottom:.2em}
+.day-toc{background:#fff;border:1px solid var(--line);border-radius:8px;padding:.5em .9em;font-size:.92rem;margin:1em 0}
+.sources{background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 16px}
+.hub-head h1{margin-top:.2em}
+
+/* 予算バー */
+.budget-bars{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:.4em 0 1em}
+.bar-row{display:flex;align-items:center;gap:10px;margin:.35em 0;font-size:.88rem}
+.bar-label{flex:0 0 38%}
+.bar-track{flex:1;background:var(--green-soft);border-radius:999px;height:14px;overflow:hidden}
+.bar-fill{display:block;height:100%;background:linear-gradient(90deg,var(--green),var(--green-vivid));border-radius:999px}
+.bar-val{flex:0 0 auto;color:var(--muted)}
+
+/* フッター */
+.site-footer{background:var(--green-deep);color:#dff3e4;margin-top:40px}
+.footer-inner{max-width:960px;margin:0 auto;padding:26px 16px}
+.footer-nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:12px}
+.site-footer a{color:#bff0cd}
+.site-footer a:hover{color:#fff}
+.copyright{font-size:.85rem;color:#9fd4ae}
+.site-footer .src{color:#9fd4ae}
+
+@media (max-width:640px){
+  .logo-text{font-size:1.45rem}
+  .site-nav{margin-left:0}
+  h1{font-size:1.4rem}
+  .hero h1{font-size:1.55rem}
+  .bar-label{flex-basis:30%}
+  .data-table th{width:38%}
+}
