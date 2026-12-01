@@ -113,7 +113,7 @@ table{border-collapse:collapse;width:100%;margin:.6em 0 1em;background:#fff}
 .footer-nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:12px}
 .site-footer a{color:#bff0cd}
 .site-footer a:hover{color:#fff}
-.footer-paguo{width:64px;height:64px;object-fit:cover;border-radius:50%;float:right;margin:0 0 8px 14px;background:#fff}
+.footer-paguo{width:92px;height:auto;border-radius:8px;float:right;margin:0 0 8px 14px;background:#fff}
 .about-paguo{width:180px;max-width:60%;height:auto;border-radius:12px;display:block;margin:10px 0}
 .copyright{font-size:.85rem;color:#9fd4ae}
 .site-footer .src{color:#9fd4ae}
