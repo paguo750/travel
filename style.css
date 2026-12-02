@@ -57,10 +57,10 @@ li{margin:.3em 0}
 /* 地図 */
 .map-wrap{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px}
 .japan-map{width:100%;height:auto;display:block}
-.japan-map .prefecture polygon{fill:#e2e2e2;stroke:#b9b9b9;stroke-width:1}
-.japan-map .prefecture.has-plan polygon{fill:var(--green-vivid);stroke:var(--green-dark)}
-.japan-map a .prefecture.has-plan polygon{cursor:pointer}
-.japan-map a:hover .prefecture.has-plan polygon{fill:var(--green-dark)}
+.japan-map .prefecture polygon,.japan-map .prefecture path{fill:#e2e2e2;stroke:#b9b9b9;stroke-width:1}
+.japan-map .prefecture.has-plan polygon,.japan-map .prefecture.has-plan path{fill:var(--green-vivid);stroke:var(--green-dark)}
+.japan-map a .prefecture.has-plan polygon,.japan-map a .prefecture.has-plan path{cursor:pointer}
+.japan-map a:hover .prefecture.has-plan polygon,.japan-map a:hover .prefecture.has-plan path{fill:var(--green-dark)}
 .map-legend{font-size:.9rem;color:var(--muted)}
 .map-legend .lg-has,.map-legend .lg-none{display:inline-block;width:1em;height:1em;border-radius:3px;vertical-align:-.1em;margin:0 .3em 0 .8em}
 .map-legend .lg-has{background:var(--green-vivid);border:1px solid var(--green-dark)}
