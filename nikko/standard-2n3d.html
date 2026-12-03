@@ -25,7 +25,29 @@
   gtag('js', new Date());
   gtag('config', 'G-669BYPTSKL');
 </script>
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "日光二泊三日の王道プラン｜東照宮・二荒山神社・輪王寺の二社一寺と、帰りに宇都宮の餃子", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "ぱぐのしっぽ"}, "publisher": {"@type": "Organization", "name": "ぱぐのしっぽ"}, "mainEntityOfPage": "https://travel.pug-o.jp/nikko/standard-2n3d.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://travel.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "関東", "item": "https://travel.pug-o.jp/area/kanto/"}, {"@type": "ListItem", "position": 3, "name": "日光二泊三日", "item": "https://travel.pug-o.jp/nikko/"}, {"@type": "ListItem", "position": 4, "name": "王道・初めて向け"}]}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "日光二泊三日の王道プラン｜東照宮・二荒山神社・輪王寺の二社一寺と、帰りに宇都宮の餃子", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "author": {"@type": "Organization", "name": "ぱぐのしっぽ"}, "publisher": {"@type": "Organization", "name": "ぱぐのしっぽ"}, "mainEntityOfPage": "https://travel.pug-o.jp/nikko/standard-2n3d.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://travel.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "関東", "item": "https://travel.pug-o.jp/area/kanto/"}, {"@type": "ListItem", "position": 3, "name": "日光二泊三日", "item": "https://travel.pug-o.jp/nikko/"}, {"@type": "ListItem", "position": 4, "name": "王道・初めて向け"}]}]</script>
+<style>
+.plan-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 4px}
+.pa-btn{appearance:none;-webkit-appearance:none;border:1px solid var(--green);background:#fff;color:var(--green-dark);border-radius:999px;padding:8px 16px;font-size:.92rem;font-weight:700;cursor:pointer;text-decoration:none;line-height:1.4;font-family:inherit}
+.pa-btn:hover{background:var(--green-soft);color:var(--green-dark)}
+.pa-save[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.pa-msg{font-size:.88rem;color:var(--muted)}
+.saved-card .saved-remove{margin-top:10px}
+</style>
+<style>
+.sim{margin-top:18px;background:#fff;border:1px solid var(--line);border-top:5px solid var(--green);border-radius:10px;padding:14px 16px}
+.sim h3{margin:.2em 0 .4em}
+.sim-lead{margin:.2em 0 .8em;font-size:.95rem}
+.sim-controls{display:flex;flex-wrap:wrap;gap:10px 16px;margin:0 0 12px}
+.sim-controls label{font-size:.92rem;font-weight:700;color:var(--green-deep)}
+.sim-controls select{display:block;margin-top:4px;font-size:1rem;padding:6px 8px;border:1px solid var(--green);border-radius:8px;background:#fff;font-family:inherit;max-width:100%}
+.sim-table th{width:38%}
+.sim-total{font-size:1.05rem;margin:.7em 0 .2em}
+.sim-total strong{color:var(--green-deep);font-size:1.3rem}
+.sim-method{margin-top:8px;font-size:.88rem;color:var(--muted)}
+.sim-method summary{cursor:pointer;font-weight:700;color:var(--green-dark)}
+.sim-method ul{margin:.4em 0;padding-left:1.2em}
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -37,6 +59,7 @@
       <a href="/">トップ</a>
       <a href="/#map">地図から探す</a>
       <a href="/theme/standard/">王道プラン</a>
+      <a href="/saved/">保存したコース</a>
       <a href="/about/">二ぱぐ三日について</a>
     </nav>
   </div>
@@ -47,23 +70,74 @@
 <p class="crumbs"><a href="/">トップ</a> ＞ <a href="/area/kanto/">関東</a> ＞ <a href="/nikko/">日光二泊三日</a> ＞ 王道・初めて向け</p>
 <article>
 <h1>日光二泊三日の王道プラン｜東照宮・二荒山神社・輪王寺の二社一寺と、帰りに宇都宮の餃子</h1>
-<p class="updated">最終更新日：2026年12月2日</p>
+<p class="updated">最終更新日：2026年12月3日</p>
 <p class="lead">世界遺産「日光の社寺」を初めて回る人向けのプランです。起点は東武日光駅・JR日光駅。1日目は神橋と二荒山神社・輪王寺、2日目は日光東照宮を午前中心にじっくり拝観し、3日目はJR日光線で宇都宮に寄ってから帰ります。社寺は隣接していて徒歩で回れるため、移動は駅との間のバスが中心です。</p>
+<div class="plan-actions" id="plan-actions" data-dest="nikko" data-slug="standard-2n3d" data-title="日光二泊三日の王道プラン｜東照宮・二荒山神社・輪王寺の二社一寺と、帰りに宇都宮の餃子" data-dest-name="日光" data-url="https://travel.pug-o.jp/nikko/standard-2n3d.html">
+  <button type="button" class="pa-btn pa-save" id="pa-save" aria-pressed="false">♡ このコースを保存</button>
+  <button type="button" class="pa-btn" id="pa-copy">リンクをコピー</button>
+  <a class="pa-btn" href="https://twitter.com/intent/tweet?text=%E6%97%A5%E5%85%89%E4%BA%8C%E6%B3%8A%E4%B8%89%E6%97%A5%E3%81%AE%E7%8E%8B%E9%81%93%E3%83%97%E3%83%A9%E3%83%B3%EF%BD%9C%E6%9D%B1%E7%85%A7%E5%AE%AE%E3%83%BB%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE%E3%83%BB%E8%BC%AA%E7%8E%8B%E5%AF%BA%E3%81%AE%E4%BA%8C%E7%A4%BE%E4%B8%80%E5%AF%BA%E3%81%A8%E3%80%81%E5%B8%B0%E3%82%8A%E3%81%AB%E5%AE%87%E9%83%BD%E5%AE%AE%E3%81%AE%E9%A4%83%E5%AD%90%EF%BD%9C%E4%BA%8C%E3%81%B1%E3%81%90%E4%B8%89%E6%97%A5&url=https%3A%2F%2Ftravel.pug-o.jp%2Fnikko%2Fstandard-2n3d.html" target="_blank" rel="noopener">Xで共有</a>
+  <a class="pa-btn" href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Ftravel.pug-o.jp%2Fnikko%2Fstandard-2n3d.html" target="_blank" rel="noopener">LINEで送る</a>
+  <span class="pa-msg" id="pa-msg" role="status"></span>
+</div>
 <section>
 <h2>このプランの基本データ</h2>
 <table class="data-table"><tr><th>起点・終点</th><td>東武日光駅・JR日光駅（帰路は宇都宮駅経由）</td></tr><tr><th>移動の中心</th><td>東武バス日光「世界遺産めぐりバス」、徒歩、JR日光線</td></tr><tr><th>宿泊エリアの考え方</th><td>日光駅周辺か世界遺産エリア周辺。バスの起点になる駅に近いほど朝の移動が楽</td></tr><tr><th>予算の目安</th><td>現地費用 1人 約17,000〜25,000円（宿泊・自宅からの往復交通費は別）</td></tr><tr><th>向いている季節</th><td>通年。紅葉の時期は社寺とバスが混雑する。冬季（11〜3月）は東照宮の閉門が16:00と早まるため、行程は午前中心に組む</td></tr></table>
 </section>
 <nav class="day-toc">行程へ移動：<a href="#day1">1日目</a> ｜ <a href="#day2">2日目</a> ｜ <a href="#day3">3日目</a>（時刻は目安です）</nav>
-<section class="day" id="day1"><h3>1日目：神橋・二荒山神社・輪王寺</h3><table class="itinerary"><tr><th class="time">11:30</th><td>東武日光駅・JR日光駅到着。宿泊先に荷物を預ける</td></tr><tr><th class="time">12:00</th><td>昼食：日光駅周辺エリアで、ゆばなど日光の地域の食を（店舗は現地で選ぶ）</td></tr><tr><th class="time">13:00</th><td>世界遺産めぐりバスで「神橋」へ（駅から約7分）。神橋を渡る（渡橋料 大人300円。渡橋時間は4〜10月8:30〜16:00、11〜3月9:30〜15:00。橋は往復する形）</td></tr><tr><th class="time">13:45</th><td>日光二荒山神社を参拝（神苑入園料 大人300円、参拝自体は無料。受付は閉門30分前まで）</td></tr><tr><th class="time">15:00</th><td>日光山輪王寺の三仏堂を拝観（輪王寺券 大人900円で大猷院と共通。受付は閉門30分前まで。冬季は16:00閉門のため早めに回る）</td></tr><tr><th class="time">16:30</th><td>世界遺産エリアの参道を散策</td></tr><tr><th class="time">18:30</th><td>夕食：日光駅周辺エリアで</td></tr></table></section><section class="day" id="day2"><h3>2日目：日光東照宮をじっくり</h3><table class="itinerary"><tr><th class="time">8:45</th><td>世界遺産めぐりバスで「表参道」へ（駅から約10分、下車徒歩約5分）</td></tr><tr><th class="time">9:00</th><td>日光東照宮を拝観（拝観料 大人1,600円。4〜10月9:00〜17:00、11〜3月9:00〜16:00、受付は閉門30分前まで）</td></tr><tr><th class="time">11:30</th><td>輪王寺の大猷院を拝観（1日目の輪王寺券で共通。行事により拝観できない日時があるため、公式で確認してから向かう）</td></tr><tr><th class="time">12:45</th><td>昼食：表参道・日光駅方面のエリアで</td></tr><tr><th class="time">14:00</th><td>東照宮宝物館を見学（別料金 大人1,000円、東照宮とのセット券2,400円）、または世界遺産エリアを再散策</td></tr><tr><th class="time">15:30</th><td>世界遺産めぐりバスで日光駅へ戻る</td></tr><tr><th class="time">16:30</th><td>宿泊先で休憩。日光駅周辺を散策</td></tr><tr><th class="time">18:30</th><td>夕食：日光駅周辺エリアで</td></tr></table></section><section class="day" id="day3"><h3>3日目：宇都宮に寄って帰路</h3><table class="itinerary"><tr><th class="time">8:30</th><td>宿泊先周辺・日光駅周辺を朝散策</td></tr><tr><th class="time">9:30</th><td>チェックアウト。日光駅からJR日光線で宇都宮駅へ（約40分が目安）</td></tr><tr><th class="time">10:20</th><td>宇都宮駅到着。コインロッカー等に荷物を預ける</td></tr><tr><th class="time">10:45</th><td>宇都宮駅周辺を散策</td></tr><tr><th class="time">12:00</th><td>昼食：宇都宮駅周辺エリアで餃子を。宇都宮は餃子の街として知られる（店舗は現地で選ぶ）</td></tr><tr><th class="time">13:30</th><td>宇都宮駅周辺で土産を購入</td></tr><tr><th class="time">14:30</th><td>宇都宮駅から帰路</td></tr></table></section>
+<section class="day" id="day1"><h3>1日目：神橋・二荒山神社・輪王寺</h3><table class="itinerary"><tr><th class="time">11:30</th><td>東武日光駅・JR日光駅到着。宿泊先に荷物を預ける</td></tr><tr><th class="time">12:00</th><td>昼食：日光駅周辺エリアで、ゆばなど日光の地域の食を（店舗は現地で選ぶ）</td></tr><tr><th class="time">13:00</th><td>世界遺産めぐりバスで「神橋」へ（駅から約7分）。神橋を渡る（渡橋料 大人300円。渡橋時間は4〜10月8:30〜16:00、11〜3月9:30〜15:00。橋は往復する形）</td></tr><tr><th class="time">13:45</th><td>日光二荒山神社を参拝（神苑入園料 大人300円、参拝自体は無料。受付は閉門30分前まで）</td></tr><tr><th class="time">15:00</th><td>日光山輪王寺の三仏堂を拝観（三仏堂券 大人400円。受付は閉門30分前まで。冬季は16:00閉門のため早めに回る。三仏堂＋大猷院の共通券「輪王寺券」（大人900円）は、両方を同じ日に回る行程向けで受付終了が4〜10月14:30・11〜3月13:30と早く、このプランの到着時刻では買えない。大猷院は2日目に単独券で拝観する）</td></tr><tr><th class="time">16:30</th><td>世界遺産エリアの参道を散策</td></tr><tr><th class="time">18:30</th><td>夕食：日光駅周辺エリアで</td></tr></table></section><section class="day" id="day2"><h3>2日目：日光東照宮をじっくり</h3><table class="itinerary"><tr><th class="time">8:45</th><td>世界遺産めぐりバスで「表参道」へ（駅から約10分、下車徒歩約5分）</td></tr><tr><th class="time">9:00</th><td>日光東照宮を拝観（拝観料 大人1,600円。4〜10月9:00〜17:00、11〜3月9:00〜16:00、受付は閉門30分前まで）</td></tr><tr><th class="time">11:30</th><td>輪王寺の大猷院を拝観（大猷院券 大人550円。行事により拝観できない日時があるため、公式で確認してから向かう）</td></tr><tr><th class="time">12:45</th><td>昼食：表参道・日光駅方面のエリアで</td></tr><tr><th class="time">14:00</th><td>東照宮宝物館を見学（別料金 大人1,000円、東照宮とのセット券2,400円）、または世界遺産エリアを再散策</td></tr><tr><th class="time">15:30</th><td>世界遺産めぐりバスで日光駅へ戻る</td></tr><tr><th class="time">16:30</th><td>宿泊先で休憩。日光駅周辺を散策</td></tr><tr><th class="time">18:30</th><td>夕食：日光駅周辺エリアで</td></tr></table></section><section class="day" id="day3"><h3>3日目：宇都宮に寄って帰路</h3><table class="itinerary"><tr><th class="time">8:30</th><td>宿泊先周辺・日光駅周辺を朝散策</td></tr><tr><th class="time">9:30</th><td>チェックアウト。日光駅からJR日光線で宇都宮駅へ（約40分が目安）</td></tr><tr><th class="time">10:20</th><td>宇都宮駅到着。コインロッカー等に荷物を預ける</td></tr><tr><th class="time">10:45</th><td>宇都宮駅周辺を散策</td></tr><tr><th class="time">12:00</th><td>昼食：宇都宮駅周辺エリアで餃子を。宇都宮は餃子の街として知られる（店舗は現地で選ぶ）</td></tr><tr><th class="time">13:30</th><td>宇都宮駅周辺で土産を購入</td></tr><tr><th class="time">14:30</th><td>宇都宮駅から帰路</td></tr></table></section>
 <section>
 <h2>移動手段まとめ</h2>
 <ul><li>世界遺産めぐり手形 大人600円（東武バス日光公式。当日のみ有効、世界遺産めぐりバスの指定区間で乗り降り自由）</li><li>世界遺産めぐりバスはJR日光駅・東武日光駅発着。神橋まで約7分、表参道まで約10分（日光市観光協会公式）</li><li>日光〜宇都宮はJR日光線で約40分が目安。3日目は宇都宮駅から帰路に就ける</li><li>世界遺産エリア内（東照宮・二荒山神社・輪王寺・神橋）は徒歩で回れる範囲。バスは駅との往復に使うのが基本</li></ul>
 </section>
 <section>
 <h2>予算の目安（1人・現地費用）</h2>
-<table class="data-table"><tr><th>交通（世界遺産めぐり手形600円×2日分、JR日光線 日光〜宇都宮の片道など）</th><td>約2,000〜3,000円</td></tr><tr><th>入場・体験（東照宮1,600円、輪王寺券900円、二荒山神社 神苑300円、神橋300円）</th><td>約3,100円</td></tr><tr><th>食費（昼3回・夜2回＋軽食）</th><td>約12,000〜18,000円</td></tr><tr><th>宿泊（別枠・2泊）</th><td>エリアと時期で変動。1泊9,000〜16,000円程度を目安に</td></tr></table>
-<div class="budget-bars"><div class="bar-row"><span class="bar-label">交通（世界遺産めぐり手形600円×2日分、JR日光線 日光〜宇都宮の片道など）</span><span class="bar-track"><span class="bar-fill" style="width:17%"></span></span><span class="bar-val">約2,000〜3,000円</span></div><div class="bar-row"><span class="bar-label">入場・体験（東照宮1,600円、輪王寺券900円、二荒山神社 神苑300円、神橋300円）</span><span class="bar-track"><span class="bar-fill" style="width:26%"></span></span><span class="bar-val">約3,100円</span></div><div class="bar-row"><span class="bar-label">食費（昼3回・夜2回＋軽食）</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-val">約12,000〜18,000円</span></div></div>
+<table class="data-table"><tr><th>交通（世界遺産めぐり手形600円×2日分、JR日光線 日光〜宇都宮の片道など）</th><td>約2,000〜3,000円</td></tr><tr><th>入場・体験（東照宮1,600円、三仏堂400円＋大猷院550円、二荒山神社 神苑300円、神橋300円）</th><td>約3,150円</td></tr><tr><th>食費（昼3回・夜2回＋軽食）</th><td>約12,000〜18,000円</td></tr><tr><th>宿泊（別枠・2泊）</th><td>エリアと時期で変動。1泊9,000〜16,000円程度を目安に</td></tr></table>
+<div class="budget-bars"><div class="bar-row"><span class="bar-label">交通（世界遺産めぐり手形600円×2日分、JR日光線 日光〜宇都宮の片道など）</span><span class="bar-track"><span class="bar-fill" style="width:17%"></span></span><span class="bar-val">約2,000〜3,000円</span></div><div class="bar-row"><span class="bar-label">入場・体験（東照宮1,600円、三仏堂400円＋大猷院550円、二荒山神社 神苑300円、神橋300円）</span><span class="bar-track"><span class="bar-fill" style="width:26%"></span></span><span class="bar-val">約3,150円</span></div><div class="bar-row"><span class="bar-label">食費（昼3回・夜2回＋軽食）</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-val">約12,000〜18,000円</span></div></div>
 <p class="note">金額はすべて目安です。公式料金が確認できているものは出典に紐づけています。</p>
+<div class="sim" id="budget-sim">
+<h3>旅行総額シミュレーション（目安）</h3>
+<p class="sim-lead">人数・宿泊グレード・移動手段を変えると、このプランの総額の目安を再計算できます。もとになる金額は、上の「予算の目安」の内訳です。</p>
+<div class="sim-controls">
+<label>人数
+<select class="sim-persons">
+<option value="1" selected>1人</option>
+<option value="2">2人</option>
+<option value="3">3人</option>
+<option value="4">4人</option>
+</select>
+</label>
+<label>宿泊グレード
+<select class="sim-grade">
+<option value="0.7">節約（宿泊費×0.7）</option>
+<option value="1" selected>標準（宿泊費×1.0）</option>
+<option value="1.5">ゆったり（宿泊費×1.5）</option>
+</select>
+</label>
+<label>現地までの移動手段
+<select class="sim-mode">
+<option value="train" selected>電車・バス（交通費×1.0）</option>
+<option value="car">車（交通費×0.7）</option>
+<option value="plane">飛行機（交通費×1.4）</option>
+<option value="none">現地集合（交通費を含まない）</option>
+</select>
+</label>
+</div>
+<table class="data-table sim-table"><tr><th>交通費</th><td class="sim-v-tpp">約2,000〜3,000円</td></tr><tr><th>観光・入場料など</th><td class="sim-v-see">約3,200円</td></tr><tr><th>食費</th><td class="sim-v-food">約12,000〜18,000円</td></tr><tr><th>宿泊費（2泊分）</th><td class="sim-v-lod">約18,000〜32,000円</td></tr></table>
+<p class="sim-total">総額の目安（<span class="sim-n">1</span>人）：<strong class="sim-total-v">約35,200〜56,200円</strong><br>（1人あたり <span class="sim-per-v">約35,200〜56,200円</span>）</p>
+
+<details class="sim-method">
+<summary>目安の計算方法</summary>
+<ul>
+<li>もとになる金額は、上の「予算の目安（1人・現地費用）」の内訳です。宿泊費は1泊分の目安に2泊分を掛けて計算します。</li>
+<li>宿泊グレードの係数：節約＝宿泊費×0.7／標準＝×1.0／ゆったり＝×1.5。</li>
+<li>移動手段の係数（交通費に掛けます）：電車・バス＝×1.0／車＝×0.7（同行者と割り勘になる想定）／飛行機＝×1.4／現地集合＝交通費を含みません。係数はプラン掲載の交通費をもとにした概算の倍率で、出発地から目的地までの実際の交通費を計算するものではありません。</li>
+<li>レンタカーなど「1台あたり」の料金は、人数分ではなく1台分として加算します。</li>
+<li>宿泊費は1人あたりの目安をもとに人数分を計算しています。部屋単位で料金が決まる宿では、実際の金額と異なる場合があります。</li>
+<li>合計は100円単位に丸めた目安です。時期や予約条件で実際の金額は変わります。特定の宿・交通機関をおすすめするものではありません。</li>
+</ul>
+</details>
+<script type="application/json" class="sim-data">{"tpp": [2000, 3000], "tveh": null, "see": [3150, 3150], "food": [12000, 18000], "lod": [9000, 16000]}</script>
+</div>
 </section>
 <section>
 <h2>見どころ</h2>
@@ -71,7 +145,7 @@
 </section>
 <section>
 <h2>注意点</h2>
-<ul><li>二社一寺共通拝観券は現在販売停止中（日光東照宮公式）。拝観料は東照宮1,600円、輪王寺券900円など施設ごとに個別に支払う</li><li>冬季（11〜3月）は東照宮が16:00閉門（受付15:30まで）、神橋の渡橋は15:00までと全体に早い。冬は社寺を午前〜早めの午後に寄せる</li><li>輪王寺は行事のため拝観できない日時がある（2月3日終日、4月2日終日など）。該当日は公式で確認し、順序を入れ替える</li><li>世界遺産めぐり手形は当日のみ有効。バスを使う日ごとに購入する</li><li>紅葉の時期などは世界遺産めぐりバスと参道が混雑する。東照宮は開門直後の午前早めの拝観にする</li></ul>
+<ul><li>二社一寺共通拝観券は現在販売停止中（日光東照宮公式）。拝観料は東照宮1,600円、輪王寺券900円など施設ごとに個別に支払う</li><li>輪王寺券（三仏堂＋大猷院の共通、大人900円）は受付終了が4〜10月14:30・11〜3月13:30と早く（日光山輪王寺公式「拝観のご案内」）、両施設を同じ日に回る前提の券。このプランは三仏堂を1日目、大猷院を2日目に分けるため、単独券の組み合わせ（三仏堂400円＋大猷院550円）で拝観する</li><li>冬季（11〜3月）は東照宮が16:00閉門（受付15:30まで）、神橋の渡橋は15:00までと全体に早い。冬は社寺を午前〜早めの午後に寄せる</li><li>輪王寺は行事のため拝観できない日時がある（2月3日終日、4月2日終日など）。該当日は公式で確認し、順序を入れ替える</li><li>世界遺産めぐり手形は当日のみ有効。バスを使う日ごとに購入する</li><li>紅葉の時期などは世界遺産めぐりバスと参道が混雑する。東照宮は開門直後の午前早めの拝観にする</li></ul>
 </section>
 <section class="sources">
 <h2>出典・確認日</h2>
@@ -159,6 +233,121 @@
 <p><a class="more-link" href="/nikko/">日光二泊三日のハブへ戻る →</a></p>
 </div>
 </main>
+<script>
+(function(){
+  var KEY = "nipagu-saved-plans";
+  var box = document.getElementById("plan-actions");
+  if (!box) return;
+  var plan = {dest: box.getAttribute("data-dest"), slug: box.getAttribute("data-slug"),
+              title: box.getAttribute("data-title"), destName: box.getAttribute("data-dest-name")};
+  var url = box.getAttribute("data-url");
+  var saveBtn = document.getElementById("pa-save");
+  var copyBtn = document.getElementById("pa-copy");
+  var msg = document.getElementById("pa-msg");
+  function load(){
+    try {
+      var v = JSON.parse(localStorage.getItem(KEY) || "[]");
+      return Array.isArray(v) ? v : [];
+    } catch (e) { return []; }
+  }
+  function store(list){
+    try { localStorage.setItem(KEY, JSON.stringify(list)); } catch (e) {}
+  }
+  function isSaved(list){
+    return list.some(function(p){ return p.dest === plan.dest && p.slug === plan.slug; });
+  }
+  function refresh(){
+    var saved = isSaved(load());
+    saveBtn.setAttribute("aria-pressed", saved ? "true" : "false");
+    saveBtn.textContent = saved ? "✓ 保存済み（タップで解除）" : "♡ このコースを保存";
+  }
+  function note(text){
+    msg.textContent = text;
+    if (text) { setTimeout(function(){ msg.textContent = ""; }, 3000); }
+  }
+  saveBtn.addEventListener("click", function(){
+    var list = load();
+    if (isSaved(list)) {
+      store(list.filter(function(p){ return !(p.dest === plan.dest && p.slug === plan.slug); }));
+      note("保存を解除しました");
+    } else {
+      list.unshift(plan);
+      store(list);
+      note("保存しました。「保存したコース」からいつでも見られます");
+    }
+    refresh();
+  });
+  copyBtn.addEventListener("click", function(){
+    function done(){ note("リンクをコピーしました"); }
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = url;
+      ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); done(); }
+      catch (e) { note("コピーできませんでした。アドレスバーのURLをご利用ください"); }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done, fallback);
+    } else { fallback(); }
+  });
+  refresh();
+})();
+</script>
+<script>
+(function(){
+  var box = document.getElementById("budget-sim");
+  if (!box) return;
+  var dataEl = box.querySelector(".sim-data");
+  if (!dataEl) return;
+  var d;
+  try { d = JSON.parse(dataEl.textContent); } catch (e) { return; }
+  var personsSel = box.querySelector(".sim-persons");
+  var gradeSel = box.querySelector(".sim-grade");
+  var modeSel = box.querySelector(".sim-mode");
+  function r100(x){ return Math.round(x / 100) * 100; }
+  function mul(rng, f){
+    if (!rng) return null;
+    return [r100(rng[0] * f), r100(rng[1] * f)];
+  }
+  function fmt(rng){
+    if (!rng) return "―";
+    var lo = rng[0].toLocaleString("ja-JP"), hi = rng[1].toLocaleString("ja-JP");
+    return rng[0] === rng[1] ? "約" + lo + "円" : "約" + lo + "〜" + hi + "円";
+  }
+  function setText(cls, text){
+    var el = box.querySelector(cls);
+    if (el) el.textContent = text;
+  }
+  function recalc(){
+    var persons = parseInt(personsSel.value, 10) || 1;
+    var grade = parseFloat(gradeSel.value) || 1;
+    var mode = modeSel.value;
+    var coef = mode === "car" ? 0.7 : mode === "plane" ? 1.4 : 1;
+    var none = mode === "none";
+    var total = [0, 0];
+    function add(rng){ if (rng) { total[0] += rng[0]; total[1] += rng[1]; } }
+    if (d.tpp) {
+      if (none) { setText(".sim-v-tpp", "含まない（現地集合）"); }
+      else { var t = mul(d.tpp, coef * persons); setText(".sim-v-tpp", fmt(t)); add(t); }
+    }
+    if (d.tveh) {
+      if (none) { setText(".sim-v-tveh", "含まない（現地集合）"); }
+      else { var v = mul(d.tveh, 1); setText(".sim-v-tveh", fmt(v)); add(v); }
+    }
+    var see = mul(d.see, persons); if (see) { setText(".sim-v-see", fmt(see)); add(see); }
+    var food = mul(d.food, persons); if (food) { setText(".sim-v-food", fmt(food)); add(food); }
+    var lod = mul(d.lod, 2 * grade * persons); if (lod) { setText(".sim-v-lod", fmt(lod)); add(lod); }
+    setText(".sim-n", String(persons));
+    setText(".sim-total-v", fmt(total));
+    setText(".sim-per-v", fmt([r100(total[0] / persons), r100(total[1] / persons)]));
+  }
+  [personsSel, gradeSel, modeSel].forEach(function(s){ s.addEventListener("change", recalc); });
+  recalc();
+})();
+</script>
 <footer class="site-footer">
   <div class="footer-inner">
     <img class="footer-paguo" src="/nipagu-travel-paguo-official.jpg" alt="" loading="lazy">
