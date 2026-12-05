@@ -127,3 +127,33 @@ table{border-collapse:collapse;width:100%;margin:.6em 0 1em;background:#fff}
   .bar-label{flex-basis:30%}
   .data-table th{width:38%}
 }
+
+/* ===== polish layer 2026-12-05: UI質感の底上げ（共通デザイン底上げ） ===== */
+.plan-card {
+  border-radius: 14px;
+  box-shadow: 0 1px 3px rgba(0, 90, 40, .08), 0 10px 26px rgba(0, 90, 40, .06);
+  transition: transform .18s ease, box-shadow .18s ease;
+  padding: 18px 18px 16px;
+}
+.plan-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 2px 4px rgba(0, 90, 40, .09), 0 16px 32px rgba(0, 90, 40, .12);
+}
+.plan-cards { gap: 18px; }
+.map-wrap {
+  max-width: 720px; margin: 0 auto; padding: 18px;
+  border-radius: 18px;
+  box-shadow: 0 2px 6px rgba(0, 90, 40, .08), 0 18px 40px rgba(0, 90, 40, .08);
+}
+.area-chip, .theme-link {
+  box-shadow: 0 1px 3px rgba(0, 90, 40, .08);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.area-chip:hover, .theme-link:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(0, 90, 40, .13); }
+.site-header { box-shadow: 0 2px 14px rgba(0, 90, 40, .18); }
+.footer-inner { padding: 38px 16px 42px; }
+.footer-nav { gap: 8px 10px; }
+.footer-nav a {
+  display: inline-block; padding: 7px 15px; border: 1px solid rgba(223, 243, 228, .5);
+  border-radius: 999px; text-decoration: none;
+}
