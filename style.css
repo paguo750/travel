@@ -1,4 +1,4 @@
-/* 二ぱぐ三日 style.css — 基調色は鮮やかな緑（Ikeda 指示 2026-12-01） */
+/* 二ぱぐ三日 style.css — 基調色は鮮やかな緑（2026-12-01） */
 :root{
   --green:#00a83c;
   --green-vivid:#00c853;
@@ -15,7 +15,7 @@
 html{scroll-behavior:smooth}
 body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--green-pale);line-height:1.8;font-size:16px}
 a{color:var(--green-dark)}
-a:hover{color:var(--green)}
+a:hover{color:var(--green-deep);text-decoration:underline}
 .wrap{max-width:960px;margin:0 auto;padding:0 16px}
 main{display:block;padding-bottom:48px}
 h1{font-size:1.65rem;line-height:1.45;margin:.4em 0 .3em;color:var(--green-deep)}
@@ -165,14 +165,14 @@ table{border-collapse:collapse;width:100%;margin:.6em 0 1em;background:#fff}
 .stat-lab { font-size: .72rem; color: #5f7263; }
 .jump-nav { display: flex; gap: 8px; overflow-x: auto; padding: 10px 0 2px; -webkit-overflow-scrolling: touch; }
 .jump-nav a { flex: 0 0 auto; background: #00702a; color: #fff; text-decoration: none; font-size: .84rem; font-weight: 600; padding: 7px 14px; border-radius: 999px; }
-.sec-kicker { font-size: .72rem; letter-spacing: .22em; font-weight: 700; color: #00a83c; margin: 26px 0 2px; }
+.sec-kicker { font-size: .72rem; letter-spacing: .22em; font-weight: 700; color: #00702a; margin: 26px 0 2px; }
 .flag-lead { line-height: 1.9; margin: 0 0 16px; }
 .flag-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
 @media (min-width: 640px) { .flag-grid { grid-template-columns: 1fr 1fr; } }
 .flag-card { display: block; background: #fff; border: 1px solid #cfe8d4; border-radius: 16px; padding: 20px 22px; text-decoration: none; color: #22301f; box-shadow: 0 2px 5px rgba(0,112,42,.07), 0 14px 30px rgba(0,112,42,.07); }
 .flag-main { background: linear-gradient(135deg, #00702a, #00a83c); color: #eefbef; border: none; }
 .flag-main .flag-head { color: #fff; } .flag-main .flag-desc { color: #d2f2da; } .flag-main .card-link { color: #dcf7e2; }
-.flag-tag { display: inline-block; font-size: .72rem; font-weight: 700; letter-spacing: .1em; background: #00a83c; color: #fff; padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; }
+.flag-tag { display: inline-block; font-size: .72rem; font-weight: 700; letter-spacing: .1em; background: #00702a; color: #fff; padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; }
 .flag-head { display: block; font-size: 1.24rem; font-weight: 700; color: #00702a; margin-bottom: 8px; }
 .flag-desc { display: block; font-size: .9rem; line-height: 1.8; margin-bottom: 10px; }
 .pick-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
@@ -180,3 +180,12 @@ table{border-collapse:collapse;width:100%;margin:.6em 0 1em;background:#fff}
 .pick-name { display: block; font-weight: 800; font-size: 1rem; color: #00702a; margin-bottom: 6px; }
 .pick-chips { display: block; }
 .pick-chip { display: inline-block; font-size: .74rem; background: #eef9f0; border: 1px solid #cfe8d4; border-radius: 999px; padding: 2px 9px; }
+/* angle3-20261208 reduced motion */
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+/* angle3-20261208 focus/tap */
+html{scroll-padding-top:84px}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #1d7fb8;outline-offset:2px}
+.jump-nav a{min-height:44px;display:inline-flex;align-items:center}
+summary{min-height:44px}
+.day h2{border-bottom:2px solid var(--green);padding-bottom:.2em}
+
