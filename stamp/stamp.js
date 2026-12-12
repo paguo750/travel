@@ -62,12 +62,30 @@ window.NIPAGU_STAMPS = [{"id":"hokkaido:gourmet","pref":"hokkaido","prefName":"å
       }
     });
   }
+  function gaEv(n, extra) {
+    try {
+      if (typeof window.gtag !== "function") return;
+      var p = { site: location.hostname, host: location.hostname, page_path: location.pathname };
+      if (extra) for (var k in extra) p[k] = extra[k];
+      window.gtag("event", n, p);
+    } catch (e) { /* ignore */ }
+  }
+  var TITLE_AT = [1, 10, 30, 60, 100, 150, 200, 250, 282];
+  function milestone(id) {
+    var total = count(), pref = BY_ID[id].pref, pc = prefCount(pref);
+    var base = { total: total, complete_prefs: completePrefs().length };
+    if (pc === 3) gaEv("stamp_milestone", Object.assign({ milestone: "pref_secret", pref: pref }, base));
+    if (pc === 6) gaEv("stamp_milestone", Object.assign({ milestone: "pref_complete", pref: pref }, base));
+    if (TITLE_AT.indexOf(total) >= 0)
+      gaEv("stamp_milestone", Object.assign({ milestone: "title", threshold: total }, base));
+  }
   function toggle(id) {
     if (!BY_ID[id]) return false;
     if (has(id)) { delete state.stamps[id]; }
     else {
       state.stamps[id] = Date.now();
       if (window.gtag) gtag("event", "stamp_press", { stamp_id: id });
+      milestone(id);
     }
     save(state);
     paintButtons();
