@@ -9,4 +9,5 @@
 - [プラン一覧](https://travel.pug-o.jp/plans/): 目的地別の二泊三日プラン
 - [テーマ別](https://travel.pug-o.jp/theme/): テーマ別のプラン
 - [コラム](https://travel.pug-o.jp/column/): 目的地の歩き方・季節の読み物
+- [都道府県ガイド](https://travel.pug-o.jp/guide/): 47都道府県の特徴・名産品・グルメ・観光スポット・祭り・歴史
 - [運営者情報](https://travel.pug-o.jp/about/): サイト概要
