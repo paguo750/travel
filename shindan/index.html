@@ -137,6 +137,18 @@
   var form = document.getElementById("shindan-form");
   var result = document.getElementById("shindan-result");
   var msg = document.getElementById("shindan-msg");
+  function gaEv(n, extra) {
+    try {
+      if (typeof window.gtag !== "function") return;
+      var p = { site: location.hostname, host: location.hostname, page_path: location.pathname };
+      if (extra) for (var k in extra) p[k] = extra[k];
+      window.gtag("event", n, p);
+    } catch (e) { /* ignore */ }
+  }
+  var shindanStarted = false;
+  form.addEventListener("change", function () {
+    if (!shindanStarted) { shindanStarted = true; gaEv("shindan_start", { total: DATA.questions.length }); }
+  });
   function esc(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
@@ -189,10 +201,10 @@
       "</p>" + bars +
       '<h3>おすすめの都道府県</h3><div class="rec-cards">' + recs + "</div>" +
       '<div class="share-row">' +
-      '<a href="https://twitter.com/intent/tweet?text=' +
+      '<a data-share="x" href="https://twitter.com/intent/tweet?text=' +
       encodeURIComponent(shareText) + "&url=" + encodeURIComponent(shareUrl) +
       '" target="_blank" rel="noopener">Xでシェア</a>' +
-      '<a href="https://social-plugins.line.me/lineit/share?url=' +
+      '<a data-share="line" href="https://social-plugins.line.me/lineit/share?url=' +
       encodeURIComponent(shareUrl) + '" target="_blank" rel="noopener">LINEで送る</a>' +
       '<button type="button" id="shindan-copy">結果文をコピー</button>' +
       '<button type="button" id="shindan-card">結果カード画像を作る</button>' +
@@ -201,7 +213,13 @@
     result.hidden = false;
     result.scrollIntoView({ behavior: "smooth", block: "start" });
     if (window.gtag) gtag("event", "shindan_complete", { result_type: top.id });
+    Array.prototype.forEach.call(result.querySelectorAll("[data-share]"), function (a) {
+      a.addEventListener("click", function () {
+        gaEv("shindan_share", { method: a.getAttribute("data-share"), result_type: top.id });
+      });
+    });
     document.getElementById("shindan-copy").addEventListener("click", function () {
+      gaEv("shindan_share", { method: "copy", result_type: top.id });
       var done = function () {
         document.getElementById("shindan-share-msg").textContent =
           "結果文をコピーしました。";
@@ -211,6 +229,7 @@
       } else { done(); }
     });
     document.getElementById("shindan-card").addEventListener("click", function () {
+      gaEv("shindan_share", { method: "image", result_type: top.id });
       drawCard(top, shareText);
     });
   });
